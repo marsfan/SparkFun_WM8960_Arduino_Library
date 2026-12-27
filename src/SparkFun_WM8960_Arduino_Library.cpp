@@ -1127,6 +1127,7 @@ boolean WM8960::setHeadphoneJackDetectInput(uint8_t setting) {
     case WM8960_JACKDETECT_RINPUT3:
       result1 = WM8960::_writeRegisterBit(WM8960_REG_ADDITIONAL_CONTROL_4, 3, 1);
       result2 = WM8960::_writeRegisterBit(WM8960_REG_ADDITIONAL_CONTROL_4, 2, 1); // JD3
+	  break;
     default:
       result1 = WM8960::_writeRegisterBit(WM8960_REG_ADDITIONAL_CONTROL_4, 3, 0); // GPIO1
       result2 = WM8960::_writeRegisterBit(WM8960_REG_ADDITIONAL_CONTROL_4, 2, 0); // defaults to 0
